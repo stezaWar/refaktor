@@ -10,16 +10,6 @@ pip install -e ".[dev]"
 python -m caesar
 ```
 
-## Проверки качества
-
-```bash
-ruff check .
-ruff format --check .
-pytest --cov=caesar
-radon cc caesar -s -a
-bash scripts/install-hooks.sh   # установить pre-commit хук (Quality Gate)
-```
-
 ## Архитектура
 
 | Модуль | Ответственность |
